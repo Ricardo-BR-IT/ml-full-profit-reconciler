@@ -1,0 +1,28 @@
+{
+  "slug": "ml-full-profit-reconciler",
+  "name": "ML-Full-Profit-Reconciler",
+  "platform": "mercadolivre",
+  "niche": "Mercado Livre DevCenter App Store • Financial Reconciliation & Tax Compliance",
+  "pitch_summary": "Automates the reconciliation of Mercado Envios Full storage fees, variable commission tiers, and tax withholding (Retenção de Impostos) against actual payout settlements to identify margin leakage in real-time.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "sync_payout_settlement",
+    "calculate_net_margin_per_sku",
+    "audit_full_storage_fees"
+  ],
+  "sample_payload": {
+    "order_id": "MLB-987654321",
+    "listing_type": "gold_pro",
+    "shipping_mode": "me2",
+    "tax_regime": "simples_nacional",
+    "storage_fee_applied": 12.5,
+    "is_full_fulfillment": true,
+    "payout_amount": 450.75
+  },
+  "scopes": [
+    "read",
+    "write",
+    "offline_access"
+  ],
+  "payment_url": "https://buy.stripe.com/8x2aEZfIBf4CfcEbAn9MY37"
+}
